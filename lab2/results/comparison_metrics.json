@@ -1,0 +1,6 @@
+{
+  "baseline_test_acc": 0.8213,
+  "augmented_test_acc": 0.7844,
+  "gain_percentage_points": -3.6900000000000044,
+  "augmentation": "standard"
+}

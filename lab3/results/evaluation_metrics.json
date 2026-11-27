@@ -1,0 +1,12 @@
+{
+  "test_loss": 1.784798224089926,
+  "test_perplexity": 5.958377569224578,
+  "best_epoch": 20,
+  "vocab_size": 65,
+  "characters": 1115394,
+  "windows": [
+    8923,
+    1115,
+    1115
+  ]
+}

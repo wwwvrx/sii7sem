@@ -1,0 +1,16 @@
+{
+  "data_dir": "lab4/data",
+  "results_dir": "lab4/results",
+  "epochs": 30,
+  "batch_size": 8,
+  "image_size": 256,
+  "base_channels": 16,
+  "lr": 0.001,
+  "seed": 42,
+  "device": "auto",
+  "quick": false,
+  "source_url": "https://www.cis.upenn.edu/~jshi/ped_html/PennFudanPed.zip",
+  "task": "binary semantic segmentation: pedestrian vs background",
+  "threshold": 0.5,
+  "metric_averaging": "micro over all test pixels"
+}

@@ -1,0 +1,12 @@
+{
+  "protocol_version": 2,
+  "dataset": "lab1/data/cifar10_images",
+  "manifest_sha256": "6ec5a3c47536d47a83c90ba500b083ba50c78f659c9e3903eec84036149597c6",
+  "model": "custom_cnn",
+  "epochs": 15,
+  "batch_size": 64,
+  "lr": 0.001,
+  "seed": 42,
+  "val_fraction": 0.2,
+  "augmentation": "standard"
+}

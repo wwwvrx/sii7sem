@@ -1,0 +1,19 @@
+Test Loss: 0.6210
+Test Accuracy: 78.44%
+
+              precision    recall  f1-score   support
+
+    airplane       0.81      0.79      0.80      1000
+  automobile       0.89      0.94      0.91      1000
+        bird       0.75      0.66      0.70      1000
+         cat       0.65      0.51      0.57      1000
+        deer       0.76      0.76      0.76      1000
+         dog       0.61      0.75      0.67      1000
+        frog       0.79      0.83      0.81      1000
+       horse       0.81      0.82      0.82      1000
+        ship       0.89      0.89      0.89      1000
+       truck       0.88      0.89      0.89      1000
+
+    accuracy                           0.78     10000
+   macro avg       0.78      0.78      0.78     10000
+weighted avg       0.78      0.78      0.78     10000
